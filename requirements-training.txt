@@ -1,0 +1,2 @@
+# Install requirements.txt first. This adds annotation/training support.
+ultralytics==8.4.118

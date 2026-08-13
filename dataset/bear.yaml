@@ -1,0 +1,5 @@
+path: C:/Users/twjui/Documents/TO-DO-PROJECTS/Auto_grinder/General_tool/dataset/bear_ready
+train: images/train
+val: images/val
+names:
+  0: bear

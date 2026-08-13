@@ -5,3 +5,16 @@ __pycache__/
 # Raw captures are local dataset material and can be very large.
 data/raw/**/*.png
 data/raw/**/*.webp
+
+# Reproducible local build and training outputs.
+dataset/*/
+!dataset/*.yaml
+runs/
+
+# Downloaded/pretrained weights at the repository root.
+/*.pt
+
+# Keep curated final weights under models/.
+models/pretrained/
+!models/
+!models/*.pt
