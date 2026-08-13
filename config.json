@@ -1,0 +1,21 @@
+{
+  "preview": {
+    "width": 960,
+    "height": 540
+  },
+  "hotkeys": {
+    "save": "F8",
+    "stop": "F12"
+  },
+  "health": {
+    "sample_interval_seconds": 0.5,
+    "black_warning_seconds": 3.0,
+    "unchanged_warning_seconds": 5.0,
+    "black_max_pixel_value": 1,
+    "unchanged_mean_difference": 0.05
+  },
+  "collection": {
+    "writer_queue_size": 4,
+    "png_compression": 3
+  }
+}

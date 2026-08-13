@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Raw captures are local dataset material and can be very large.
+data/raw/**/*.png
+data/raw/**/*.webp
